@@ -47,3 +47,37 @@ Range: `1` - `1000`
 
 Configures the amount of times to repeat flashing the LEDs when the algorithm triggers.
 Range: `1` - `32`
+
+### Trigger Threshold
+
+### Toss Threshold
+
+### Pixel Threshold
+
+### Pixel Range
+
+## Access Point
+
+### Access Point Name
+
+### Access Point Password
+
+## Wi-Fi
+
+### Network Name
+
+### Security Key
+
+## Pixel Format
+
+### Grayscale
+
+### RGB565
+
+## Brightness
+
+## Contrast
+
+## Saturation
+
+## Reset to Defaults
