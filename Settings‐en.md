@@ -1,0 +1,45 @@
+## Audio
+
+### Media Volume
+
+Controls the volume of the audio track played when the algorithm triggers. This is relative to the system's media volume which needs to be turned up.
+
+### Audio Track
+
+The audio track to play when the algorithm triggers.
+
+### Reset Audio Track
+
+Resets the audio track to the default.
+
+## Algorithm
+
+### REM Detection
+
+Monitors the video feed for rapid eye movement patterns.
+
+### Motion Detection
+
+Monitors the video feed for any motion above the Threshold.
+
+## LEDs
+
+### Red
+
+Toggles the red LED on and off.
+
+### Green
+
+Toggles the red LED on and off.
+
+### Blue
+
+Toggles the red LED on and off.
+
+### Interval
+
+Configures the delay between turning the LEDs on and off when the algorithm triggers. Range: `1` - `1000`
+
+### Flashes
+
+Configures the amount of times to repeat flashing the LEDs when the algorithm triggers. Range: `1` - `32`
