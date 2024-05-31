@@ -24,7 +24,7 @@ Monitors the video feed for any motion above the Threshold.
 
 ## LEDs
 
-Controls the how the LEDs flash when the algorithm triggers.
+Controls the how the LEDs flash when the algorithm triggers. The red, green, and blue LEDs can be combined to mix colors.
 
 ### Red
 
