@@ -24,6 +24,8 @@ Monitors the video feed for any motion above the Threshold.
 
 ## LEDs
 
+Controls the how the LEDs flash when the algorithm triggers.
+
 ### Red
 
 Toggles the red LED on and off.
@@ -38,8 +40,10 @@ Toggles the red LED on and off.
 
 ### Interval
 
-Configures the delay between turning the LEDs on and off when the algorithm triggers. Range: `1` - `1000`
+Configures the delay between turning the LEDs on and off when the algorithm triggers.
+Range: `1` - `1000`
 
 ### Flashes
 
-Configures the amount of times to repeat flashing the LEDs when the algorithm triggers. Range: `1` - `32`
+Configures the amount of times to repeat flashing the LEDs when the algorithm triggers.
+Range: `1` - `32`
