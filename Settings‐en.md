@@ -2,11 +2,11 @@
 
 ### Media Volume
 
-Controls the volume of the audio track played when the algorithm triggers. This is relative to the system's media volume which needs to be turned up.
+Controls the volume of the audio track played when the [Algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) triggers. This is relative to the system's media volume which needs to be turned up.
 
 ### Audio Track
 
-The audio track to play when the algorithm triggers.
+The audio track to play when the [Algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) triggers.
 
 ### Reset Audio Track
 
@@ -20,11 +20,11 @@ Monitors the video feed for rapid eye movement patterns.
 
 ### Motion Detection
 
-Monitors the video feed for any motion above the Threshold.
+Monitors the video feed for any motion above the [Trigger Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#trigger-threshold).
 
 ## LEDs
 
-Controls the how the LEDs flash when the algorithm triggers. The red, green, and blue LEDs can be combined to mix colors.
+Controls the how the LEDs flash when the [Algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) triggers. The red, green, and blue LEDs can be combined to mix colors.
 
 ### Red
 
@@ -40,19 +40,19 @@ Toggles the red LED on and off.
 
 ### Interval
 
-Configures the delay between turning the LEDs on and off when the algorithm triggers.
+Configures the delay between turning the LEDs on and off when the [Algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) triggers.
 
 Range: `1` - `1000`.
 
 ### Flashes
 
-Configures the amount of times to repeat flashing the LEDs when the algorithm triggers.
+Configures the amount of times to repeat flashing the LEDs when the [Algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) triggers.
 
 Range: `1` - `32`.
 
 ### Trigger Threshold
 
-The amount of pixels that must change between video frames for the [algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) to count it as a movement.
+The amount of pixels that must change between video frames for the [Algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) to count it as a movement.
 
 ### Toss Threshold
 
@@ -84,7 +84,7 @@ The password to connect to the Wi-Fi access point.
 
 ## Wi-Fi
 
-When enabled, the camera will connect to the configured Wi-Fi [Network Name](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#network-name) using the [Security Key](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#security-key]. Any device connected to the Wi-Fi network can then access the camera's video stream on port 8080.
+When enabled, the camera will connect to the configured Wi-Fi [Network Name](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#network-name) using the [Security Key](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#security-key). Any device connected to the Wi-Fi network can then access the camera's video stream on port 8080.
 
 ### Network Name
 
