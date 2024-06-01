@@ -40,6 +40,8 @@ Range: `1` - `64`.
 
 The amount of neighboring pixels in a row that must be above the [Pixel Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#pixel-threshold) for a pixel to be counted in the [Trigger Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#trigger-threshold). This filters out background noise from individual pixels changing.
 
+Range: `1` - `64`.
+
 ## LEDs
 
 Controls the how the LEDs flash when the [Algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) triggers. The red, green, and blue LEDs can be combined to mix colors.
