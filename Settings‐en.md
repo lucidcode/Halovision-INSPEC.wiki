@@ -16,11 +16,29 @@ Resets the audio track to the default.
 
 ### REM Detection
 
-Monitors the video feed for rapid eye movement patterns.
+Monitors the video feed and triggers [Audio](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#audio) and [LEDs](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#leds) if 8 eye movements above the [Trigger Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#trigger-threshold) are counted within a minute. Resets if any movement above the [Toss Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#toss-threshold) is detected.
 
 ### Motion Detection
 
 Monitors the video feed for any motion above the [Trigger Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#trigger-threshold).
+
+### Trigger Threshold
+
+The amount of pixels that must change between video frames for the [Algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) to count it as a movement.
+
+### Toss Threshold
+
+The amount of pixels that must change between video frames for the [REM Detection](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#rem-detection) algorithm to consider it a toss and turn movement and reset the eye movement count to 0.
+
+### Pixel Threshold
+
+The amount that a single pixel must changed between frames to be counted in the [Trigger Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#trigger-threshold).
+
+Range: `1` - `64`.
+
+### Pixel Range
+
+The amount of neighboring pixels in a row that must be above the [Pixel Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#pixel-threshold) for a pixel to be counted in the [Trigger Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#trigger-threshold). This filters out background noise from individual pixels changing.
 
 ## LEDs
 
@@ -49,24 +67,6 @@ Range: `1` - `1000`.
 Configures the amount of times to repeat flashing the LEDs when the [Algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) triggers.
 
 Range: `1` - `32`.
-
-### Trigger Threshold
-
-The amount of pixels that must change between video frames for the [Algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) to count it as a movement.
-
-### Toss Threshold
-
-The amount of pixels that must change between video frames for the [REM Detection](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#rem-detection) algorithm to consider it a toss and turn movement and reset the eye movement count to 0.
-
-### Pixel Threshold
-
-The amount that a single pixel must changed between frames to be counted in the [Trigger Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#trigger-threshold).
-
-Range: `1` - `64`.
-
-### Pixel Range
-
-The amount of neighboring pixels in a row that must be above the [Pixel Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#pixel-threshold) for a pixel to be counted in the [Trigger Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#trigger-threshold). This filters out background noise from individual pixels changing.
 
 Range: `1` - `64`.
 
