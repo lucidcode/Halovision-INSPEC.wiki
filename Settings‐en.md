@@ -94,31 +94,28 @@ The name of the Wi-Fi network to connect to.
 
 The password for the Wi-Fi network.
 
-## Pixel Format
+## Camera Settings
+
+### Pixel Format
 
 Configures the pixel format for the camera.
 
-### Grayscale
+- `Grayscale`: 8-bits per pixel (black-and-white).
+- `RGB565`: 16-bits per pixel (color).
 
-8-bits per pixel.
-
-### RGB565
-
-16-bits per pixel.
-
-## Brightness
+### Brightness
 
 Configures the camera image brightness.
 
 Range: `-3` to `+3`.
 
-## Contrast
+### Contrast
 
 Configures the camera image contrast.
 
 Range: `-3` to `+3`.
 
-## Saturation
+### Saturation
 
 Configures the camera image saturation.
 
