@@ -41,43 +41,89 @@ Toggles the red LED on and off.
 ### Interval
 
 Configures the delay between turning the LEDs on and off when the algorithm triggers.
-Range: `1` - `1000`
+
+Range: `1` - `1000`.
 
 ### Flashes
 
 Configures the amount of times to repeat flashing the LEDs when the algorithm triggers.
-Range: `1` - `32`
+
+Range: `1` - `32`.
 
 ### Trigger Threshold
 
+The amount of pixels that must change between video frames for the [algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) to count it as a movement.
+
 ### Toss Threshold
+
+The amount of pixels that must change between video frames for the [REM Detection](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#rem-detection) algorithm to consider it a toss and turn movement and reset the eye movement count to 0.
 
 ### Pixel Threshold
 
+The amount that a single pixel must changed between frames to be counted in the [Trigger Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#trigger-threshold).
+
+Range: `1` - `64`.
+
 ### Pixel Range
+
+The amount of neighboring pixels in a row that must be above the [Pixel Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#pixel-threshold) for a pixel to be counted in the [Trigger Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#trigger-threshold). This filters out background noise from individual pixels changing.
+
+Range: `1` - `64`.
 
 ## Access Point
 
+When enabled, the camera will broadcast a Wi-Fi access point that you can connect to from your pc or mobile device in order to stream the video feed on port 8080.
+
 ### Access Point Name
+
+The name of the Wi-Fi access point that the device broadcasts.
 
 ### Access Point Password
 
+The password to connect to the Wi-Fi access point.
+
 ## Wi-Fi
+
+When enabled, the camera will connect to the configured Wi-Fi [Network Name](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#network-name) using the [Security Key](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#security-key]. Any device connected to the Wi-Fi network can then access the camera's video stream on port 8080.
 
 ### Network Name
 
+The name of the Wi-Fi network to connect to.
+
 ### Security Key
+
+The password for the Wi-Fi network.
 
 ## Pixel Format
 
+Configures the pixel format for the camera.
+
 ### Grayscale
+
+8-bits per pixel.
 
 ### RGB565
 
+16-bits per pixel.
+
 ## Brightness
+
+Configures the camera image brightness.
+
+Range: `-3` to `+3`.
 
 ## Contrast
 
+Configures the camera image contrast.
+
+Range: `-3` to `+3`.
+
 ## Saturation
 
+Configures the camera image saturation.
+
+Range: `-3` to `+3`.
+
 ## Reset to Defaults
+
+Resets to the default settings.
