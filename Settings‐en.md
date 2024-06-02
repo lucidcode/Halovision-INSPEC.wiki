@@ -1,5 +1,7 @@
 ## Audio
 
+![INSPEC Audio Settings - Lucid Scribe Android](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/audio.png?raw=true "INSPEC Audio Settings")
+
 ### Media Volume
 
 Controls the volume of the audio track played when the [Algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) triggers. This is relative to the system's media volume which needs to be turned up.
@@ -13,6 +15,8 @@ The audio track to play when the [Algorithm](https://github.com/lucidcode/Halovi
 Resets the audio track to the default.
 
 ## LEDs
+
+![INSPEC LED Settings - Lucid Scribe Android](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/led.gif?raw=true "INSPEC LED Settings")
 
 Controls the how the LEDs flash when the [Algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) triggers. The red, green, and blue LEDs can be combined to mix colors.
 
@@ -42,6 +46,8 @@ Range: `1` - `32`.
 
 ## Algorithm
 
+![INSPEC Algorithm Settings - Lucid Scribe Android](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/algorithm.png?raw=true "INSPEC Algorithm Settings")
+
 ### REM Detection
 
 Monitors the video feed and triggers [Audio](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#audio) and [LEDs](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#leds) if 8 eye movements above the [Trigger Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#trigger-threshold) are counted within a minute. Resets if any movement above the [Toss Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#toss-threshold) is detected.
@@ -70,31 +76,37 @@ The amount of neighboring pixels in a row that must be above the [Pixel Threshol
 
 Range: `1` - `64`.
 
-## Access Point
+## Network Settings
+
+![INSPEC Network Settings - Lucid Scribe Android](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/network.png?raw=true "INSPEC Network Settings - Lucid Scribe Android")
+
+### Access Point
 
 When enabled, the camera will broadcast a Wi-Fi access point that you can connect to from your pc or mobile device in order to stream the video feed on port 8080.
 
-### Access Point Name
+#### Access Point Name
 
 The name of the Wi-Fi access point that the device broadcasts.
 
-### Access Point Password
+#### Access Point Password
 
 The password to connect to the Wi-Fi access point.
 
-## Wi-Fi
+### Wi-Fi
 
 When enabled, the camera will connect to the configured Wi-Fi [Network Name](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#network-name) using the [Security Key](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#security-key). Any device connected to the Wi-Fi network can then access the camera's video stream on port 8080.
 
-### Network Name
+#### Network Name
 
 The name of the Wi-Fi network to connect to.
 
-### Security Key
+#### Security Key
 
 The password for the Wi-Fi network.
 
 ## Camera Settings
+
+![INSPEC Camera Settings - Lucid Scribe Android](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/camera.png?raw=true "INSPEC Camera Settings")
 
 ### Pixel Format
 
