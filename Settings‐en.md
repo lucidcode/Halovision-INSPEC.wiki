@@ -38,7 +38,7 @@ Toggles the red LED on and off.
 
 Configures the delay between turning the LEDs on and off.
 
-Range: `1` - `1000`.
+Range: `1` - `1000` milliseconds.
 
 ### Flashes
 
