@@ -2,13 +2,15 @@
 
 ![INSPEC Audio Settings - Lucid Scribe Android](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/audio.png?raw=true "INSPEC Audio Settings")
 
+Controls the audio track played when the [Algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) triggers.
+
 ### Media Volume
 
-Controls the volume of the audio track played when the [Algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) triggers. This is relative to the system's media volume which needs to be turned up.
+Controls the volume of the audio track. This is relative to the system's media volume which needs to be turned up.
 
 ### Audio Track
 
-The audio track to play when the [Algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) triggers.
+The audio track to play.
 
 ### Reset Audio Track
 
@@ -34,13 +36,13 @@ Toggles the red LED on and off.
 
 ### Interval
 
-Configures the delay between turning the LEDs on and off when the [Algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) triggers.
+Configures the delay between turning the LEDs on and off.
 
 Range: `1` - `1000`.
 
 ### Flashes
 
-Configures the amount of times to repeat flashing the LEDs when the [Algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) triggers.
+Configures the amount of times to repeat flashing the LEDs.
 
 Range: `1` - `32`.
 
