@@ -60,9 +60,13 @@ Monitors the video feed for any motion above the [Trigger Threshold](https://git
 
 The amount of pixels that must change between video frames for the [Algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) to count it as a movement.
 
+Range: `1` - `1000`.
+
 ### Toss Threshold
 
 The amount of pixels that must change between video frames for the [REM Detection](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#rem-detection) algorithm to consider it a toss and turn movement and reset the eye movement count to 0.
+
+Range: `100` - `100000`.
 
 ### Pixel Threshold
 
