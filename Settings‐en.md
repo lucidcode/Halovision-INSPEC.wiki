@@ -28,11 +28,11 @@ Toggles the red LED on and off.
 
 ### Green
 
-Toggles the red LED on and off.
+Toggles the green LED on and off.
 
 ### Blue
 
-Toggles the red LED on and off.
+Toggles the blue LED on and off.
 
 ### Interval
 
