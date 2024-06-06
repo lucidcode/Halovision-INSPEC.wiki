@@ -1,6 +1,6 @@
 ## Audio
 
-![INSPEC Audio Settings - Lucid Scribe Android](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/audio.png?raw=true "INSPEC Audio Settings")
+![INSPEC Audio Settings](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/audio.png?raw=true "INSPEC Audio Settings")
 
 Controls the audio track played when the [Algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) triggers.
 
@@ -18,7 +18,7 @@ Resets the audio track to the default.
 
 ## LEDs
 
-![INSPEC LED Settings - Lucid Scribe Android](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/led.gif?raw=true "INSPEC LED Settings")
+![INSPEC LED Settings](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/led.gif?raw=true "INSPEC LED Settings")
 
 Controls how the LEDs flash when the [Algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) triggers. The red, green, and blue LEDs can be combined to mix colors.
 
