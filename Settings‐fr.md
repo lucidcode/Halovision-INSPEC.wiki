@@ -1,0 +1,144 @@
+## Audio
+
+![INSPEC Paramètres Audio](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/audio.png?raw=true "INSPEC Paramètres Audio")
+
+Contrôle le fichier audio qui est lu lorsque l'algorithme est déclenché.
+
+### Volume (Media Volume)
+
+Contrôle le volume du fichier audio. Il est relatif au volume du média du système, qui doit être augmenté.
+
+### Fichier Audio (Audio Track)
+
+Le fichier audio à lire.
+
+### Restaurer Fichier Audio  (Reset Audio Track)
+
+Rétablit le fichier audio à sa valeur par défaut.
+
+## LED (LEDs)
+
+![INSPEC Paramètres LED](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/led.gif?raw=true "INSPEC Paramètres LED")
+
+Contrôle le clignotement des LED. Les LED rouges, vertes et bleues peuvent être combinées pour mélanger les couleurs.
+
+### Rouge
+
+Allume et éteint la LED rouge.
+
+### Vert
+
+Allume et éteint la LED verte.
+
+### Bleu
+
+Allume et éteint la LED bleue.
+
+### Intervalle (Interval)
+
+Définit le délai entre l'allumage et l'extinction des LED.
+
+Range: `1` - `1000` Millisecondes.
+
+### Blinken (Flashes)
+
+Définit la fréquence à laquelle les LED doivent clignoter de manière répétée.
+
+Range: `1` - `32`.
+
+## Algorithme (Algorithm)
+
+![INSPEC Paramètres Algorithme](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/algorithm.png?raw=true "INSPEC Paramètres Algorithme")
+
+### Détection Sommeil Paradoxal (REM Detection)
+
+Surveille le signal vidéo et déclenche l'audio et les LED si 8 mouvements oculaires supérieurs au seuil de déclenchement sont comptés en l'espace d'une minute. Se réinitialise lorsqu'un mouvement supérieur au seuil de mouvement de rotation est détecté.
+
+### Détection Mouvement (Motion Detection)
+
+Surveille le signal vidéo pour détecter tout mouvement supérieur à la valeur seuil de mouvement
+
+### Seuil Déclenchement (Trigger Threshold)
+
+Le nombre de pixels qui doivent changer entre les images vidéo pour que l'algorithme les compte comme mouvement.
+
+Range: `1` - `1000`.
+
+### Seuil Rotation (Toss Threshold)
+
+Le nombre de pixels qui doivent changer entre les images vidéo pour que l'algorithme de détection MEB considère cela comme un mouvement de rotation et remette le compte des mouvements oculaires à 0.
+
+Range: `100` - `100000`.
+
+### Seuil Pixel (Pixel Threshold)
+
+La valeur par laquelle un seul pixel doit changer entre deux images vidéo pour être pris en compte dans le seuil de déclenchement.
+
+Range: `1` - `64`.
+
+### Pixels Étendue (Pixel Range)
+
+Le nombre de pixels voisins dans une rangée qui doivent être supérieurs au seuil de pixels pour qu'un pixel soit compté dans le seuil de déclenchement. Cela permet de filtrer le bruit de fond dû à la modification de certains pixels.
+
+Range: `1` - `64`.
+
+## Paramètres Réseau (Network Settings)
+
+![INSPEC Paramètres Réseau](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/network.png?raw=true "INSPEC Paramètres Réseau")
+
+### Point d'Accès Wi-Fi (Access Point)
+
+Lorsque cette fonction est activée, la caméra envoie un point d'accès Wi-Fi qui peut être connecté à partir d'un PC ou d'un appareil mobile pour transmettre le flux vidéo sur le port 8080.
+
+#### Nom du Point d'Accès (Access Point Name)
+
+Le nom du point d'accès Wi-Fi diffusé par l'appareil.
+
+#### Mot de Passe du Point d'Accès (Access Point Password)
+
+Le mot de passe pour la connexion au point d'accès Wi-Fi.
+
+### Wi-Fi
+
+Lorsque cette fonction est activée, la caméra se connecte au réseau WLAN configuré et utilise la clé de sécurité. Tous les appareils connectés au réseau WLAN peuvent alors accéder au flux vidéo de la caméra via le port 8080.
+
+#### Nom du Réseau (Network Name)
+
+Le nom du réseau Wi-Fi auquel se connecter.
+
+#### Clé de Sécurité (Security Key)
+
+Le mot de passe pour le réseau Wi-Fi.
+
+## Paramètres Caméra (Camera Settings)
+
+![INSPEC Paramètres Caméra](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/camera.png?raw=true "INSPEC Paramètres Caméra")
+
+### Format de Pixel (Pixel Format)
+
+Configure le format de pixel pour la caméra.
+
+- `Grayscale`: 8 bits par pixel (noir et blanc).
+- `RGB565`: 16 bits par pixel (couleur).
+
+### Luminosité (Brightness)
+
+Configure la luminosité de l'image de la caméra.
+
+Range: `-3` to `+3`.
+
+### Contraste (Contrast)
+
+Configure le contraste de l'image de la caméra.
+
+Range: `-3` to `+3`.
+
+### Saturation
+
+Configure la saturation de l'image de la caméra.
+
+Range: `-3` to `+3`.
+
+## Réinitialiser les valeurs par défaut (Reset to Defaults)
+
+Rétablit les paramètres par défaut.
