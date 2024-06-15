@@ -56,7 +56,11 @@ Monitors the video feed and triggers [Audio](https://github.com/lucidcode/Halovi
 
 ### Motion Detection
 
-Monitors the video feed for any motion above the [Trigger Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#trigger-threshold).
+Monitors the video feed and triggers when any motion above the [Trigger Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#trigger-threshold) is detected.
+
+### Face Detection
+
+Monitors the video feed and triggers when a face is detected.
 
 ### Trigger Threshold
 
