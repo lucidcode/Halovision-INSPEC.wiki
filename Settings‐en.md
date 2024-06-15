@@ -100,15 +100,21 @@ Draw a rectangle around the face region.
 
 ### Face Stages
 
-Lower stages is faster but less accurate.
+Lower stages results in a faster detection rate, but less accurate.
+
+Range: `1` - `25`.
 
 ### Face Threshold
 
 Higher threshold results in a higher detection rate, with more false positives.
 
+Range: `0` - `1`.
+
 ### Face Scale Factor
 
 Lower scale factor scales-down the image more and detects smaller objects.
+
+Range: `1` - `2`.
 
 ## Network Settings
 
