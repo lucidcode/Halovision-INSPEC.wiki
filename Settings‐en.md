@@ -88,7 +88,7 @@ Range: `1` - `64`.
 
 ## Face Detection
 
-![INSPEC Face Detection - Lucid Scribe Android](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/network.png?raw=true "INSPEC Face Detection - Lucid Scribe Android")
+![INSPEC Face Detection - Lucid Scribe Android](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/face.png?raw=true "INSPEC Face Detection - Lucid Scribe Android")
 
 ### Track Face
 
