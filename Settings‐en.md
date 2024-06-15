@@ -92,7 +92,7 @@ Range: `1` - `64`.
 
 ### Track Face
 
-When enabled, the algorithm will only measure variances inside the region of a face if a face is detected in the video feed.
+When enabled, the algorithm will only measure variances inside the region of a face if a face is detected in the video feed. This overrides some camera settings to optimize the images for face detection.
 
 ### Draw Face Region
 
