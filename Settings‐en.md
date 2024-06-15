@@ -86,6 +86,30 @@ The amount of neighboring pixels in a row that must be above the [Pixel Threshol
 
 Range: `1` - `64`.
 
+## Face Detection
+
+![INSPEC Face Detection - Lucid Scribe Android](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/network.png?raw=true "INSPEC Face Detection - Lucid Scribe Android")
+
+### Track Face
+
+When enabled, the algorithm will only measure variances inside the region of a face if a face is detected in the video feed.
+
+### Draw Face Region
+
+Draw a rectangle around the face region.
+
+### Face Stages
+
+Lower stages is faster but less accurate.
+
+### Face Threshold
+
+Higher threshold results in a higher detection rate, with more false positives.
+
+### Face Scale Factor
+
+Lower scale factor scales-down the image more and detects smaller objects.
+
 ## Network Settings
 
 ![INSPEC Network Settings - Lucid Scribe Android](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/network.png?raw=true "INSPEC Network Settings - Lucid Scribe Android")
