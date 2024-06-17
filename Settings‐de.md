@@ -38,13 +38,13 @@ Schaltet die blaue LED ein und aus.
 
 Legt die Verzögerung zwischen dem Ein- und Ausschalten der LEDs fest.
 
-Range: `1` - `1000` Millisekunden.
+Reichweite: `1` - `1000` Millisekunden.
 
 ### Blinken (Flashes)
 
 Legt fest, wie oft die LEDs wiederholt blinken sollen.
 
-Range: `1` - `32`.
+Reichweite: `1` - `32`.
 
 ## Algorithmus (Algorithm)
 
@@ -58,29 +58,63 @@ Range: `1` - `32`.
 
 Überwacht das Videosignal auf Bewegungen über dem  Bewegungsschwellenwerts.
 
+### Gesichtsdetektion (Face Detection)
+
+Überwacht das Videosignal und löst Audio und LEDs aus, wenn ein Gesicht erfasst wird.
+
 ### Auslöseschwelle (Trigger Threshold)
 
 Die Anzahl der Pixel, die sich zwischen Videoframes ändern müssen, damit der Algorithmus sie als Bewegung zählt.
 
-Range: `1` - `1000`.
+Reichweite: `1` - `1000`.
 
 ### Drehbewegungsschwelle (Toss Threshold)
 
 Die Anzahl der Pixel, die sich zwischen den Videoframes ändern müssen, damit der REM-Detektionsalgorithmus dies als Drehbewegung betrachtet und die Augenbewegungszählung auf 0 zurücksetzt.
 
-Range: `100` - `100000`.
+Reichweite: `100` - `100000`.
 
 ### Pixel Schwellenwert (Pixel Threshold)
 
 Der Wert, um den sich ein einzelnes Pixel zwischen zwei Videoframes ändern muss, damit es in der Auslöseschwelle berücksichtigt wird.
 
-Range: `1` - `64`.
+Reichweite: `1` - `64`.
 
-### Pixel Umfang (Pixel Range)
+### Pixel Reichweite (Pixel Range)
 
 Die Anzahl der benachbarten Pixel in einer Reihe, die über der Pixelschwelle liegen müssen, damit ein Pixel in der Auslöseschwelle gezählt wird. Dadurch wird das Hintergrundrauschen durch die Veränderung einzelner Pixel herausgefiltert.
 
-Range: `1` - `64`.
+Reichweite: `1` - `64`.
+
+### Gesichtsdetektion (Face Detection)
+
+![INSPEC Face Detection - Lucid Scribe Android](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/face.png?raw=true "INSPEC Face Detection - Lucid Scribe Android")
+
+### Gesicht Erfassen (Track Face)
+
+Wenn diese Option aktiviert ist, misst der Algorithmus nur Abweichungen innerhalb des Bereichs eines Gesichts. Diese Funktion überschreibt einige Kameraeinstellungen zur Optimierung der Bilder für die Gesichtsdetektion.
+
+### Gesichtsregion Zeichnen (Draw Face Region)
+
+Zeichnet ein Rechteck um die Gesichtsregion.
+
+### Gesicht Stufen (Face Stages)
+
+Niedrigere Stufen führen zu einer höheren Erkennungsrate, sind aber weniger genau.
+
+Reichweite: `1` - `25`.
+
+### Gesicht Schwellenwert (Face Threshold)
+
+Ein höherer Schwellenwert führt zu einer höheren Erkennungsrate, aber auch zu mehr Fehlalarmen.
+
+Reichweite: `0` - `1`.
+
+### Gesicht Skalierungsfaktor (Face Scale Factor)
+
+Ein niedrigerer Skalierungsfaktor verkleinert das Bild stärker und erkennt kleinere Objekte.
+
+Reichweite: `1` - `2`.
 
 ## Netzwerk Einstellungen (Network Settings)
 
