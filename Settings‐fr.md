@@ -38,13 +38,13 @@ Allume et éteint la LED bleue.
 
 Définit le délai entre l'allumage et l'extinction des LED.
 
-Range: `1` - `1000` Millisecondes.
+Plage de Valeurs: `1` - `1000` Millisecondes.
 
 ### Blinken (Flashes)
 
 Définit la fréquence à laquelle les LED doivent clignoter de manière répétée.
 
-Range: `1` - `32`.
+Plage de Valeurs: `1` - `32`.
 
 ## Algorithme (Algorithm)
 
@@ -56,31 +56,65 @@ Surveille le signal vidéo et déclenche l'audio et les LED si 8 mouvements ocul
 
 ### Détection Mouvement (Motion Detection)
 
-Surveille le signal vidéo pour détecter tout mouvement supérieur à la valeur seuil de mouvement
+Surveille le signal vidéo pour détecter tout mouvement supérieur à la valeur seuil de mouvement.
+
+### Détection du Visage (Face Detection)
+
+Surveille le signal vidéo et déclenche l'audio et les LED lorsqu'un visage est détecté.
 
 ### Seuil Déclenchement (Trigger Threshold)
 
 Le nombre de pixels qui doivent changer entre les images vidéo pour que l'algorithme les compte comme mouvement.
 
-Range: `1` - `1000`.
+Plage de Valeurs: `1` - `1000`.
 
 ### Seuil Rotation (Toss Threshold)
 
 Le nombre de pixels qui doivent changer entre les images vidéo pour que l'algorithme de détection MEB considère cela comme un mouvement de rotation et remette le compte des mouvements oculaires à 0.
 
-Range: `100` - `100000`.
+Plage de Valeurs: `100` - `100000`.
 
 ### Seuil Pixel (Pixel Threshold)
 
 La valeur par laquelle un seul pixel doit changer entre deux images vidéo pour être pris en compte dans le seuil de déclenchement.
 
-Range: `1` - `64`.
+Plage de Valeurs: `1` - `64`.
 
 ### Pixels Étendue (Pixel Range)
 
 Le nombre de pixels voisins dans une rangée qui doivent être supérieurs au seuil de pixels pour qu'un pixel soit compté dans le seuil de déclenchement. Cela permet de filtrer le bruit de fond dû à la modification de certains pixels.
 
-Range: `1` - `64`.
+Plage de Valeurs: `1` - `64`.
+
+## Détection du Visage (Face Detection)
+
+![INSPEC Face Detection - Lucid Scribe Android](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/face.png?raw=true "INSPEC Face Detection - Lucid Scribe Android")
+
+### Saisir Visage (Track Face)
+
+Lorsque cette option est activée, l'algorithme ne mesure les écarts que dans la zone d'un visage.Cette fonction remplace certains paramètres de la caméra afin d'optimiser les images pour la détection des visages.
+
+### Dessiner la Région du Visage (Draw Face Region)
+
+Dessine un rectangle autour de la région du visage.
+
+### Visage Étapes(Face Stages)
+
+Les niveaux inférieurs entraînent un taux de détection plus élevé, mais sont moins précis.
+
+Plage de Valeurs: `1` - `25`.
+
+### Visage Seuil (Face Threshold)
+
+Une valeur seuil plus élevée entraîne un taux de détection plus élevé, mais aussi davantage de fausses alertes.
+
+Plage de Valeurs: `0` - `1`.
+
+### Visage Facteur d'Échelle (Face Scale Factor)
+
+Un facteur de mise à l'échelle plus faible réduit davantage l'image et détecte les objets plus petits.
+
+Plage de Valeurs: `1` - `2`.
 
 ## Paramètres Réseau (Network Settings)
 
@@ -125,19 +159,19 @@ Configure le format de pixel pour la caméra.
 
 Configure la luminosité de l'image de la caméra.
 
-Range: `-3` to `+3`.
+Plage de Valeurs: `-3` to `+3`.
 
 ### Contraste (Contrast)
 
 Configure le contraste de l'image de la caméra.
 
-Range: `-3` to `+3`.
+Plage de Valeurs: `-3` to `+3`.
 
 ### Saturation
 
 Configure la saturation de l'image de la caméra.
 
-Range: `-3` to `+3`.
+Plage de Valeurs: `-3` to `+3`.
 
 ## Réinitialiser les valeurs par défaut (Reset to Defaults)
 
