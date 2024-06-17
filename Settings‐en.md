@@ -96,7 +96,7 @@ When enabled, the algorithm will only measure variances inside the region of a f
 
 ### Draw Face Region
 
-Draw a rectangle around the face region.
+Draws a rectangle around the face region.
 
 ### Face Stages
 
