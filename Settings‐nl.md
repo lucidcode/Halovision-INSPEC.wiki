@@ -38,13 +38,13 @@ Schakelt de blauwe LED aan en uit.
 
 Bepaalt de vertraging tussen het in- en uitschakelen van de LED's.
 
-Range: `1` - `1000` milliseconden.
+Bereik: `1` - `1000` milliseconden.
 
 ### Knipperen
 
 Bepaalt hoe vaak de LED's herhaald moeten knipperen.
 
-Range: `1` - `32`.
+Bereik: `1` - `32`.
 
 ## Algoritme (Algorithm)
 
@@ -58,29 +58,63 @@ Bewaakt het videosignaal en activeert audio en LED's als er binnen een minuut 8 
 
 Controleert het videosignaal op bewegingen boven de bewegingsdrempel.
 
+### Gezichtsdetectie (Face Detection)
+
+Bewaakt het videosignaal en activeert audio en LED's wanneer een gezicht wordt gedetecteerd.
+
 ### Triggerdrempel (Trigger Threshold)
 
 Het aantal pixels dat moet veranderen tussen videoframes voordat het algoritme ze als beweging telt.
 
-Range: `1` - `1000`.
+Bereik: `1` - `1000`.
 
 ### Draaidrempel (Toss Threshold)
 
 Het aantal pixels dat moet veranderen tussen videoframes voordat het SEM-detectiealgoritme dit als draaibeweging opvat en de telling van de oogbeweging op 0 zet.
 
-Range: `100` - `100000`.
+Bereik: `100` - `100000`.
 
 ### Pixeldrempel (Pixel Threshold)
 
 De waarde die een individuele pixel moet veranderen tussen twee videoframes om deze in rekening te brengen voor de triggerdrempel.
 
-Range: `1` - `64`.
+Bereik: `1` - `64`.
 
 ### Pixelbereik (Pixel Range)
 
 Het aantal aangrenzende pixels in een rij dat boven de pixeldrempel moet liggen om een pixel mee te tellen in de triggerdrempel. Dit filtert de achtergrondruis weg die wordt veroorzaakt door wijzigingen in individuele pixels.
 
-Range: `1` - `64`.
+Bereik: `1` - `64`.
+
+## Gezichtsdetectie (Face Detection)
+
+![INSPEC Face Detection - Lucid Scribe Android](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/face.png?raw=true "INSPEC Face Detection - Lucid Scribe Android")
+
+### Gesicht Trekken (Track Face)
+
+Als deze optie is geactiveerd, meet het algoritme alleen afwijkingen binnen het gebied van een gezicht. Deze functie overschrijft sommige camera-instellingen om de beelden te optimaliseren voor gezichtsdetectie.
+
+### Teken Gezichtsregio (Draw Face Region)
+
+Tekent een rechthoek rond de gezichtsregio.
+
+### Gezicht Stappen (Face Stages)
+
+Lagere niveaus leiden tot een hoger detectiepercentage, maar zijn minder nauwkeurig.
+
+Bereik: `1` - `25`.
+
+### Gezichtsdrempel (Face Threshold)
+
+Een hogere drempelwaarde leidt tot een hoger detectiepercentage, maar ook tot meer valse alarmen.
+
+Bereik: `0` - `1`.
+
+### Gezichtsschaalfactor (Face Scale Factor)
+
+Een lagere schaalfactor verkleint de afbeelding meer en herkent kleinere objecten.
+
+Bereik: `1` - `2`.
 
 ## Netwerk Instellingen (Network Settings)
 
@@ -125,19 +159,19 @@ Configureert het pixelformaat van de camera.
 
 Configureert de helderheid van het camerabeeld.
 
-Range: `-3` to `+3`.
+Bereik: `-3` to `+3`.
 
 ### Kontrast (Contrast)
 
 Configureert het contrast van het camerabeeld.
 
-Range: `-3` to `+3`.
+Bereik: `-3` to `+3`.
 
 ### Verzadiging (Saturation)
 
 Configureert de verzadiging van het camerabeeld.
 
-Range: `-3` to `+3`.
+Bereik: `-3` to `+3`.
 
 ## Terugzetten naar Standaardwaarden (Reset to Defaults)
 
