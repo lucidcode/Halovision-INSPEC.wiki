@@ -86,7 +86,7 @@ Die Anzahl der benachbarten Pixel in einer Reihe, die über der Pixelschwelle li
 
 Reichweite: `1` - `64`.
 
-### Gesichtsdetektion (Face Detection)
+## Gesichtsdetektion (Face Detection)
 
 ![INSPEC Face Detection - Lucid Scribe Android](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/face.png?raw=true "INSPEC Face Detection - Lucid Scribe Android")
 
