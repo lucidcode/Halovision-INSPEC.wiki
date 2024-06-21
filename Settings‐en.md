@@ -155,6 +155,14 @@ Configures the pixel format for the camera.
 - `Grayscale`: 8-bits per pixel (black-and-white).
 - `RGB565`: 16-bits per pixel (color).
 
+### Horizontal Mirror
+
+Mirrors the camera image.
+
+### Vertical Flip
+
+Flips the camera image vertically.
+
 ### Brightness
 
 Configures the camera image brightness.
