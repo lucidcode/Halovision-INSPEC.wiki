@@ -155,6 +155,14 @@ Configureert het pixelformaat van de camera.
 - `Grayscale`: 8 bits per pixel (zwart-wit).
 - `RGB565`: 16 bits per pixel (kleur).
 
+### Horizontaal spiegel (Horizontal Mirror)
+
+Spiegelt het camerabeeld.
+
+### Verticale flip (Vertical Flip)
+
+Draait het camerabeeld verticaal.
+
 ### Helderheid (Brightness)
 
 Configureert de helderheid van het camerabeeld.
