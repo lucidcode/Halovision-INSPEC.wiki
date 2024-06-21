@@ -155,6 +155,14 @@ Configure le format de pixel pour la caméra.
 - `Grayscale`: 8 bits par pixel (noir et blanc).
 - `RGB565`: 16 bits par pixel (couleur).
 
+### Miroir Horizontal (Horizontal Mirror)
+
+Miroir de l'image de la caméra.
+
+### Flip Vertical (Vertical Flip)
+
+Permet de faire pivoter l'image de la caméra verticalement.
+
 ### Luminosité (Brightness)
 
 Configure la luminosité de l'image de la caméra.
