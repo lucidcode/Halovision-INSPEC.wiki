@@ -155,6 +155,14 @@ Konfiguriert das Pixelformat für die Kamera.
 - `Grayscale`: 8-Bits pro Pixel (Schwarzweiß).
 - `RGB565`: 16-Bits pro Pixel (Farbe).
 
+### Horizontal-Spiegel (Horizontal Mirror)
+
+Spiegelt das Kamerabild.
+
+### Vertikaler Flip (Vertical Flip)
+
+Dreht das Kamerabild vertikal um.
+
 ### Helligkeit (Brightness)
 
 Konfiguriert die Helligkeit des Kamerabildes.
