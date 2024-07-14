@@ -86,13 +86,13 @@ Le nombre de pixels voisins dans une rangée qui doivent être supérieurs au se
 
 Plage de Valeurs: `1` - `64`.
 
-### Délai de déclenchement (secondes)
+### Délai de déclenchement (secondes) [Trigger Delay]
 
 Le délai avant que les alarmes visuelles et sonores ne se déclenchent lorsque le REM est détecté.
 
 Range: `0` - `300`.
 
-### Intervalle de déclenchement (minutes)
+### Intervalle de déclenchement (minutes) [Trigger Interval]
 
 Le temps d'attente entre les déclenchements en cas de phases de sommeil paradoxal prolongées.
 
