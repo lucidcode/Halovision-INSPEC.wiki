@@ -86,6 +86,18 @@ Het aantal aangrenzende pixels in een rij dat boven de pixeldrempel moet liggen 
 
 Bereik: `1` - `64`.
 
+### Triggervertraging (seconden)
+
+De vertraging voordat visuele en akoestische alarmen worden geactiveerd wanneer REM wordt gedetecteerd.
+
+Range: `0` - `300`.
+
+### Triggerinterval (minuten)
+
+De wachttijd tussen triggers voor langere REM-fasen.
+
+Range: `1` - `30`.
+
 ## Gezichtsdetectie (Face Detection)
 
 ![INSPEC Face Detection - Lucid Scribe Android](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/face.png?raw=true "INSPEC Face Detection - Lucid Scribe Android")
