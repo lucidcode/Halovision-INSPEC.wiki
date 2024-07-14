@@ -86,13 +86,13 @@ Het aantal aangrenzende pixels in een rij dat boven de pixeldrempel moet liggen 
 
 Bereik: `1` - `64`.
 
-### Triggervertraging (seconden)
+### Triggervertraging (seconden) [Trigger Delay]
 
 De vertraging voordat visuele en akoestische alarmen worden geactiveerd wanneer REM wordt gedetecteerd.
 
 Range: `0` - `300`.
 
-### Triggerinterval (minuten)
+### Triggerinterval (minuten) [Trigger Interval]
 
 De wachttijd tussen triggers voor langere REM-fasen.
 
