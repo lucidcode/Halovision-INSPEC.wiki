@@ -86,6 +86,18 @@ The amount of neighboring pixels in a row that must be above the [Pixel Threshol
 
 Range: `1` - `64`.
 
+### Trigger Delay (seconds)
+
+The delay before triggering visual and audio alerts when REM is detected.
+
+Range: `0` - `300`.
+
+### Trigger Interval (minutes)
+
+The amount of time to wait between triggers during extended REM periods.
+
+Range: `1` - `30`.
+
 ## Face Detection
 
 ![INSPEC Face Detection - Lucid Scribe Android](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/face.png?raw=true "INSPEC Face Detection - Lucid Scribe Android")
