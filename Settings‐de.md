@@ -86,13 +86,13 @@ Die Anzahl der benachbarten Pixel in einer Reihe, die über der Pixelschwelle li
 
 Reichweite: `1` - `64`.
 
-### Auslöseverzögerung (Sekunden)
+### Auslöseverzögerung (Sekunden) [Trigger Delay]
 
 Die Verzögerung, bevor visuelle und akustische Alarme ausgelöst werden, wenn REM erkannt wird.
 
 Range: `0` - `300`.
 
-### Auslöseintervall (Minuten)
+### Auslöseintervall (Minuten) [Trigger Interval]
 
 Die Wartezeit zwischen den Auslösungen bei längeren REM-Phasen.
 
