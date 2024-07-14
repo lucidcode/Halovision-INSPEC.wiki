@@ -72,7 +72,7 @@ Plage de Valeurs: `1` - `1000`.
 
 Le nombre de pixels qui doivent changer entre les images vidéo pour que l'algorithme de détection MEB considère cela comme un mouvement de rotation et remette le compte des mouvements oculaires à 0.
 
-Plage de Valeurs: `100` - `100000`.
+Plage de Valeurs: `100` - `10000`.
 
 ### Seuil Pixel (Pixel Threshold)
 
