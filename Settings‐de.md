@@ -86,6 +86,18 @@ Die Anzahl der benachbarten Pixel in einer Reihe, die über der Pixelschwelle li
 
 Reichweite: `1` - `64`.
 
+### Auslöseverzögerung (Sekunden)
+
+Die Verzögerung, bevor visuelle und akustische Alarme ausgelöst werden, wenn REM erkannt wird.
+
+Range: `0` - `300`.
+
+### Auslöseintervall (Minuten)
+
+Die Wartezeit zwischen den Auslösungen bei längeren REM-Phasen.
+
+Range: `1` - `30`.
+
 ## Gesichtsdetektion (Face Detection)
 
 ![INSPEC Face Detection - Lucid Scribe Android](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/face.png?raw=true "INSPEC Face Detection - Lucid Scribe Android")
