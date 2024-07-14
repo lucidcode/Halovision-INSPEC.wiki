@@ -72,7 +72,7 @@ Reichweite: `1` - `1000`.
 
 Die Anzahl der Pixel, die sich zwischen den Videoframes ändern müssen, damit der REM-Detektionsalgorithmus dies als Drehbewegung betrachtet und die Augenbewegungszählung auf 0 zurücksetzt.
 
-Reichweite: `100` - `100000`.
+Reichweite: `100` - `10000`.
 
 ### Pixel Schwellenwert (Pixel Threshold)
 
