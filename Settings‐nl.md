@@ -72,7 +72,7 @@ Bereik: `1` - `1000`.
 
 Het aantal pixels dat moet veranderen tussen videoframes voordat het SEM-detectiealgoritme dit als draaibeweging opvat en de telling van de oogbeweging op 0 zet.
 
-Bereik: `100` - `100000`.
+Bereik: `100` - `10000`.
 
 ### Pixeldrempel (Pixel Threshold)
 
