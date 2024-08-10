@@ -106,6 +106,10 @@ Range: `1` - `30`.
 
 When enabled, the algorithm will only measure variances inside the region of a face if a face is detected in the video feed. This overrides some camera settings to optimize the images for face detection.
 
+### Track Eyes
+
+Limits the algorithm to measure variances inside the region near the eyes. This filters breathing artifacts from mouth movements.
+
 ### Draw Face Region
 
 Draws a rectangle around the face region.
