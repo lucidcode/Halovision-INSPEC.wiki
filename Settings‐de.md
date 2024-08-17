@@ -106,6 +106,10 @@ Range: `1` - `30`.
 
 Wenn diese Option aktiviert ist, misst der Algorithmus nur Abweichungen innerhalb des Bereichs eines Gesichts. Diese Funktion überschreibt einige Kameraeinstellungen zur Optimierung der Bilder für die Gesichtsdetektion.
 
+### Augen Erfassen (Track Eyes)
+
+Beschränkt den Algorithmus auf die Messung von Abweichungen innerhalb des Bereichs in der Nähe der Augen. Dadurch werden Atemartefakte durch Mundbewegungen herausgefiltert.
+
 ### Gesichtsregion Zeichnen (Draw Face Region)
 
 Zeichnet ein Rechteck um die Gesichtsregion.
