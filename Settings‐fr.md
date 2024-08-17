@@ -106,6 +106,10 @@ Range: `1` - `30`.
 
 Lorsque cette option est activée, l'algorithme ne mesure les écarts que dans la zone d'un visage.Cette fonction remplace certains paramètres de la caméra afin d'optimiser les images pour la détection des visages.
 
+### Saisir Yeux (Track Eyes)
+
+Limite l'algorithme à la mesure des écarts dans la zone proche des yeux. Cela permet de filtrer les artefacts respiratoires dus aux mouvements de la bouche.
+
 ### Dessiner la Région du Visage (Draw Face Region)
 
 Dessine un rectangle autour de la région du visage.
