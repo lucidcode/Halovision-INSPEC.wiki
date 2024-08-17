@@ -106,7 +106,7 @@ Range: `1` - `30`.
 
 Als deze optie is geactiveerd, meet het algoritme alleen afwijkingen binnen het gebied van een gezicht. Deze functie overschrijft sommige camera-instellingen om de beelden te optimaliseren voor gezichtsdetectie.
 
-### Ogen Detecteren
+### Ogen Detecteren (Track Eyes)
 
 Beperkt het algoritme tot het meten van afwijkingen binnen het gebied bij de ogen. Dit filtert ademhalingsartefacten veroorzaakt door mondbewegingen.
 
