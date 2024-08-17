@@ -102,9 +102,13 @@ Range: `1` - `30`.
 
 ![INSPEC Face Detection - Lucid Scribe Android](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/face.png?raw=true "INSPEC Face Detection - Lucid Scribe Android")
 
-### Gesicht Trekken (Track Face)
+### Gesicht Detecteren (Track Face)
 
 Als deze optie is geactiveerd, meet het algoritme alleen afwijkingen binnen het gebied van een gezicht. Deze functie overschrijft sommige camera-instellingen om de beelden te optimaliseren voor gezichtsdetectie.
+
+### Ogen Detecteren
+
+Beperkt het algoritme tot het meten van afwijkingen binnen het gebied bij de ogen. Dit filtert ademhalingsartefacten veroorzaakt door mondbewegingen.
 
 ### Teken Gezichtsregio (Draw Face Region)
 
