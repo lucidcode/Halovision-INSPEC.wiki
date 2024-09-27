@@ -12,6 +12,10 @@ Contrôle le volume du fichier audio. Il est relatif au volume du média du syst
 
 Le fichier audio à lire.
 
+### Jouer au Bruit Blanc (Play White Noise)
+
+Lit les fichiers audio en silence pour maintenir la connexion avec les casques et bandeaux audio Bluetooth.
+
 ### Restaurer Fichier Audio  (Reset Audio Track)
 
 Rétablit le fichier audio à sa valeur par défaut.
