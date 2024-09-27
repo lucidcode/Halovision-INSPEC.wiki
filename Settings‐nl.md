@@ -10,6 +10,10 @@ Regelt het volume van het audiobestand. Het is relatief ten opzichte van het med
 
 ### Audiobestand (Audio Track)
 
+### Witte Ruis Afspelen (Play White Noise)
+
+Speelt audiobestanden met stilte af om verbinding te houden met Bluetooth audio-hoofdtelefoons en hoofdbanden.
+
 Het audiobestand dat wordt afgespeeld.
 
 ### Reset Audiobestand (Reset Audio Track)
