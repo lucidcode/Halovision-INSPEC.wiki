@@ -12,6 +12,10 @@ Steuert die Lautstärke der Audiodatei. Sie ist relativ zur Medienlautstärke de
 
 Die Audiodatei, die abgespielt werden soll.
 
+### Weißes Rauschen Abspielen (Play White Noise)
+
+Spielt Audiodateien mit Stille ab, um die Verbindung zu Bluetooth-Audiokopfhörern und -Stirnbändern aufrechtzuerhalten.
+
 ### Audiodatei Wiederherstellen (Reset Audio Track)
 
 Setzt die Audiodatei auf den Standardwert zurück.
