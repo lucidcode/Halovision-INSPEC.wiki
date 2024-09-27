@@ -12,6 +12,10 @@ Controls the volume of the audio track. This is relative to the system's media v
 
 The audio track to play.
 
+### Play White Noise
+
+Plays audio tracks with silence to maintain connections to Bluetooth audio headphones and headbands.
+
 ### Reset Audio Track
 
 Resets the audio track to the default.
