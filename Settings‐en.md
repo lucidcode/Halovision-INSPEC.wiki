@@ -154,7 +154,7 @@ The password to connect to the Wi-Fi access point.
 
 ### Wi-Fi
 
-When enabled, the camera will connect to the configured Wi-Fi [Network Name](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#network-name) using the [Security Key](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#security-key). Any device connected to the Wi-Fi network can then access the camera's video stream on port 8080.
+When enabled, the camera will connect to the configured Wi-Fi [Network Name](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#network-name) using the [Security Key](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#security-key). Any device connected to the Wi-Fi network can then access the camera's video stream on port `8080`.
 
 #### Network Name
 
@@ -163,6 +163,14 @@ The name of the Wi-Fi network to connect to.
 #### Security Key
 
 The password for the Wi-Fi network.
+
+### IP Address
+
+The IP address of the INSPEC device.
+
+### Start Second Stream
+
+Starts a second video stream on port `8082` in order to connect from Lucid Scribe Desktop in parallel.
 
 ## Camera Settings
 
