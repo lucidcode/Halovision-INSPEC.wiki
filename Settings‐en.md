@@ -142,7 +142,7 @@ Range: `1` - `2`.
 
 ### Access Point
 
-When enabled, the camera will broadcast a Wi-Fi access point that you can connect to from your pc or mobile device in order to stream the video feed on port 8080.
+When enabled, the camera will broadcast a Wi-Fi access point that you can connect to from your pc or mobile device in order to stream the video feed on port `8080`.
 
 #### Access Point Name
 
