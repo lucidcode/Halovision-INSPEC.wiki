@@ -22,7 +22,7 @@ Resets the audio track to the default.
 
 ## Vibration
 
-![INSPEC VibrationSettings](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/vibration.png?raw=true "INSPEC Vibration Settings")
+![INSPEC Vibration Settings](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/vibration.jpg?raw=true "INSPEC Vibration Settings")
 
 ### Vibrate
 
