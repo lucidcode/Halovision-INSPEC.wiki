@@ -20,6 +20,18 @@ Plays audio tracks with silence to maintain connections to Bluetooth audio headp
 
 Resets the audio track to the default.
 
+## Vibration
+
+![INSPEC VibrationSettings](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/vibrate.png?raw=true "INSPEC VibrationSettings")
+
+### Vibrate
+
+Vibrates the phone when the [Algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) triggers.
+
+### Send Notifications
+
+Sends notifications that can be configured to vibrate smartwatches when the [Algorithm](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#algorithm) triggers.
+
 ## LEDs
 
 ![INSPEC LED Settings](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/led.gif?raw=true "INSPEC LED Settings")
