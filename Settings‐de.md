@@ -140,6 +140,18 @@ Reichweite: `1` - `2`.
 
 ![INSPEC Netzwerk Einstellungen](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/network.png?raw=true "INSPEC Netzwerk Einstellungen")
 
+### WLAN (Wi-Fi)
+
+Wenn diese Funktion aktiviert ist, verbindet sich die Kamera mit dem konfigurierten WLAN-Netzwerk und verwendet den Sicherheitsschlüssel. Alle Geräte, die mit dem WLAN-Netzwerk verbunden sind, können dann auf den Videostream der Kamera über Port 8080 zugreifen.
+
+#### Netzwerk Name (Network Name)
+
+Der Name des WLAN-Netzwerks, mit dem eine Verbindung hergestellt werden soll.
+
+#### Sicherheitsschlüssel (Security Key)
+
+Das Passwort für das WLAN-Netzwerk.
+
 ### WLAN-Zugangspunkt (Access Point)
 
 Wenn diese Funktion aktiviert ist, sendet die Kamera einen WLAN-Zugangspunkt, der von einem PC oder einem mobilen Gerät aus verbunden werden kann, um den Videostream auf Port 8080 zu übertragen.
@@ -152,17 +164,13 @@ Der Name des WLAN-Zugangspunkts, den das Gerät ausstrahlt.
 
 Das Passwort für die Verbindung mit dem WLAN-Zugangspunkt.
 
-### WLAN (Wi-Fi)
+### IP Adresse
 
-Wenn diese Funktion aktiviert ist, verbindet sich die Kamera mit dem konfigurierten WLAN-Netzwerk und verwendet den Sicherheitsschlüssel. Alle Geräte, die mit dem WLAN-Netzwerk verbunden sind, können dann auf den Videostream der Kamera über Port 8080 zugreifen.
+Die IP-Adresse des INSPEC-Geräts.
 
-#### Netzwerk Name (Network Name)
+### Zweiten Stream Starten
 
-Der Name des WLAN-Netzwerks, mit dem eine Verbindung hergestellt werden soll.
-
-#### Sicherheitsschlüssel (Security Key)
-
-Das Passwort für das WLAN-Netzwerk.
+Startet einen zweiten Video-Stream auf Port `8082`, um eine parallele Verbindung von Lucid Scribe Desktop zu ermöglichen.
 
 ## Kamera Einstellungen (Camera Settings)
 
