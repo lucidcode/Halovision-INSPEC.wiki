@@ -183,7 +183,7 @@ Konfiguriert das Pixelformat für die Kamera.
 - `Grayscale`: 8-Bits pro Pixel (Schwarzweiß).
 - `RGB565`: 16-Bits pro Pixel (Farbe).
 
-### Horizontal-Spiegel (Horizontal Mirror)
+### Horizontal Spiegeln (Horizontal Mirror)
 
 Spiegelt das Kamerabild.
 
