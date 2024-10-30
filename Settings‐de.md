@@ -22,7 +22,7 @@ Setzt die Audiodatei auf den Standardwert zurück.
 
 ## Vibration
 
-![INSPEC Vibration Settings](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/vibration.png?raw=true "INSPEC Vibration Settings")
+![INSPEC Vibration Einstellungen](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/vibration.png?raw=true "INSPEC Vibration Einstellungen")
 
 ### Vibrieren (Vibrate)
 
