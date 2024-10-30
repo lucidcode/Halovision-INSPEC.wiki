@@ -10,15 +10,27 @@ Regelt het volume van het audiobestand. Het is relatief ten opzichte van het med
 
 ### Audiobestand (Audio Track)
 
+Het audiobestand dat wordt afgespeeld.
+
 ### Witte Ruis Afspelen (Play White Noise)
 
 Speelt audiobestanden met stilte af om verbinding te houden met Bluetooth audio-hoofdtelefoons en hoofdbanden.
 
-Het audiobestand dat wordt afgespeeld.
-
 ### Reset Audiobestand (Reset Audio Track)
 
 Zet het audiobestand terug op de standaardwaarde.
+
+## Trilling
+
+![INSPEC Trilling Instellingen](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/vibration.png?raw=true "INSPEC Trilling Instellingen")
+
+### Trillen (Vibrate)
+
+Laat de mobiele telefoon trillen wanneer het algoritme wordt geactiveerd.
+
+### Meldingen verzenden (Send Notifications)
+
+Stuurt meldingen die kunnen worden geconfigureerd om smartwatches te laten trillen wanneer het algoritme wordt geactiveerd.
 
 ## LEDs
 
