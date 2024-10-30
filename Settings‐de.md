@@ -20,6 +20,18 @@ Spielt Audiodateien mit Stille ab, um die Verbindung zu Bluetooth-Audiokopfhöre
 
 Setzt die Audiodatei auf den Standardwert zurück.
 
+## Vibration
+
+![INSPEC Vibration Settings](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/vibration.png?raw=true "INSPEC Vibration Settings")
+
+### Vibrieren (Vibrate)
+
+Vibriert das Handy, wenn der Algorithmusausgelöst wird.
+
+### Benachrichtigungen Senden (Send Notifications)
+
+Sendet Benachrichtigungen, die so konfiguriert werden können, dass Smartwatches vibrieren, wenn der Algorithmus ausgelöst wird.
+
 ## LEDs
 
 ![INSPEC LED Einstellungen](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/led.gif?raw=true "INSPEC LED Einstellungen")
