@@ -20,6 +20,18 @@ Lit les fichiers audio en silence pour maintenir la connexion avec les casques e
 
 Rétablit le fichier audio à sa valeur par défaut.
 
+## Vibration
+
+![INSPEC Paramètres Vibration](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/vibration.png?raw=true "INSPEC Paramètres Vibration")
+
+### Vibrer (Vibrate)
+
+Vibre le téléphone portable lorsque l'algorithme est déclenché.
+
+### Envoyer des Notifications (Send Notifications)
+
+Envoie des notifications qui peuvent être configurées pour faire vibrer les smartwatches lorsque l'algorithme est déclenché.
+
 ## LED (LEDs)
 
 ![INSPEC Paramètres LED](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/led.gif?raw=true "INSPEC Paramètres LED")
