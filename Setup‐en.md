@@ -23,3 +23,13 @@ Place the camera on a bedside table or edge of the bed facing the pillow. Enable
 > Lie on your right side with the knees bent enough to make the body stable. If it's comfortable, rest the left arm along your side and place the right hand under the cheek or pillow.
 
 \- Tenzin Wangyal Rinpoche: The Tibetan Yogas of Dream and Sleep: Practices for Awakening
+
+## Timing
+
+### REM phases
+
+The practices should be carried out after several hours of sleep. If you normally sleep between 23:00 - 07:00, then you should sleep for 5-6 hours before positioning yourself; i.e. around 4-5 o'clock in the morning.
+
+### Routine
+
+The effect is reduced if you wake up every morning at 05:00 instead of 07:00. Try to maintain the 23:00 - 07:00 routine from Monday to Friday and then practice at 05:00 on Saturdays and Sundays.
