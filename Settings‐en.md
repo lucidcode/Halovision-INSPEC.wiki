@@ -152,18 +152,6 @@ Range: `1` - `2`.
 
 ![INSPEC Network Settings - Lucid Scribe Android](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/network.png?raw=true "INSPEC Network Settings - Lucid Scribe Android")
 
-### Access Point
-
-When enabled, the camera will broadcast a Wi-Fi access point that you can connect to from your pc or mobile device in order to stream the video feed on port `8080`.
-
-#### Access Point Name
-
-The name of the Wi-Fi access point that the device broadcasts.
-
-#### Access Point Password
-
-The password to connect to the Wi-Fi access point.
-
 ### Wi-Fi
 
 When enabled, the camera will connect to the configured Wi-Fi [Network Name](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#network-name) using the [Security Key](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#security-key). Any device connected to the Wi-Fi network can then access the camera's video stream on port `8080`.
@@ -175,6 +163,18 @@ The name of the Wi-Fi network to connect to.
 #### Security Key
 
 The password for the Wi-Fi network.
+
+### Access Point
+
+When enabled, the camera will broadcast a Wi-Fi access point that you can connect to from your pc or mobile device in order to stream the video feed on port `8080`.
+
+#### Access Point Name
+
+The name of the Wi-Fi access point that the device broadcasts.
+
+#### Access Point Password
+
+The password to connect to the Wi-Fi access point.
 
 ### IP Address
 
