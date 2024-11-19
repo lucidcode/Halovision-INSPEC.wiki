@@ -24,6 +24,10 @@ Secure the camera above the bed, facing down. Ensure that [vertical flip](https:
 
 Place the camera on a bedside table or edge of the bed facing the pillow. Enable [horizontal mirror](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#horizontal-mirror) and ensure that the tilt matches the angle of your face to improve the efficiency of the face detection algorithm.
 
+## IR Spotlight Placement
+
+Aim the infrared spotlight at the roof or towards the wall you are facing. The reflected light creates a more balanced luminosity.
+
 ## Posture
 
 > Lie on your right side with the knees bent enough to make the body stable. If it's comfortable, rest the left arm along your side and place the right hand under the cheek or pillow.
