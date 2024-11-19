@@ -46,7 +46,35 @@ As the INSPEC watches you sleep, so you can learn to watch yourself while you sl
 
 ### Dream Induction
 
-Use the Deep Playlist or Reality Checks modules in the Lucid Scribe app to to play the audio track throughout the day. Perform a state test each time you hear the track. It is more effective to question your state than to perform reality checks; ask yourself if you are dreaming, exam where you are and how you got there, and be on the lookout for anything that seems surreal. When the INSPEC detects rapid-eye-movement patterns and plays the audio track, you should be primed to question your state in the dream and take conscious control. If the audio track wakes you up, continue with the [Dream Exit Induction](https://github.com/lucidcode/Halovision-INSPEC/wiki/Setup%E2%80%90en#dream-exit-induction) practice. You can lower the volume and play soft background music during the night to lower the chances of it waking you up.
+1. Prepare During the Day
+
+- Use the Deep Playlist or Reality Checks modules in the Lucid Scribe app to play an audio track periodically throughout the day.
+
+- Each time you hear the track, perform a state test:
+
+  - Instead of merely doing a reality check, actively question your state of consciousness.
+
+  - Ask yourself: *Am I dreaming?*
+
+  - Examine your surroundings and consider how you arrived at your current location.
+
+  - Look for anything unusual or surreal that might indicate you're in a dream.
+
+2. Prime for Lucidity at Night
+
+- When the INSPEC detects rapid eye movement (REM) patterns during sleep, it will play the audio track.
+
+- Hearing this track in your dream should trigger you to question your state and recognize you’re dreaming, allowing you to take conscious control.
+
+3. Adjust for Comfort
+
+If the audio track wakes you up:
+
+- Lower the volume.
+
+- Play soft background music during the night.
+
+- Continue with the [Dream Exit Induction](https://github.com/lucidcode/Halovision-INSPEC/wiki/Setup%E2%80%90en#dream-exit-induction) practice.
 
 ### Sense of Awareness
 
