@@ -68,13 +68,13 @@ As the INSPEC watches you sleep, so you can learn to watch yourself while you sl
 
 3. Adjust for Comfort
 
-If the audio track wakes you up:
+  - If the audio track wakes you up:
 
-- Lower the volume.
+    - Lower the volume.
 
-- Play soft background music during the night.
+    - Play soft background music during the night.
 
-- Continue with the [Dream Exit Induction](https://github.com/lucidcode/Halovision-INSPEC/wiki/Setup%E2%80%90en#dream-exit-induction) practice.
+    - Continue with the [Dream Exit Induction](https://github.com/lucidcode/Halovision-INSPEC/wiki/Setup%E2%80%90en#dream-exit-induction) practice.
 
 ### Sense of Awareness
 
