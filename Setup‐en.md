@@ -46,7 +46,7 @@ As the INSPEC watches you sleep, so you can learn to watch yourself while you sl
 
 ### Dream Induction
 
-1. Prepare During the Day
+#### Prepare During the Day
 
 - Use the Deep Playlist or Reality Checks modules in the Lucid Scribe app to play an audio track periodically throughout the day.
 
@@ -60,21 +60,21 @@ As the INSPEC watches you sleep, so you can learn to watch yourself while you sl
 
   - Look for anything unusual or surreal that might indicate you're in a dream.
 
-2. Prime for Lucidity at Night
+#### Prime for Lucidity at Night
 
 - When the INSPEC detects rapid eye movement (REM) patterns during sleep, it will play the audio track.
 
 - Hearing this track in your dream should trigger you to question your state and recognize you’re dreaming, allowing you to take conscious control.
 
-3. Adjust for Comfort
+#### Adjust for Comfort
 
-  - If the audio track wakes you up:
+If the audio track wakes you up:
 
-    - Lower the volume.
+- Lower the volume.
 
-    - Play soft background music during the night.
+- Play soft background music during the night.
 
-    - Continue with the [Dream Exit Induction](https://github.com/lucidcode/Halovision-INSPEC/wiki/Setup%E2%80%90en#dream-exit-induction) practice.
+- Continue with the [Dream Exit Induction](https://github.com/lucidcode/Halovision-INSPEC/wiki/Setup%E2%80%90en#dream-exit-induction) practice.
 
 ### Sense of Awareness
 
