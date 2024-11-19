@@ -2,11 +2,17 @@
 
 ### Bluetooth
 
-Ensure that Bluetooth is enabled on your phone before connecting.
+Ensure that Bluetooth is enabled on your phone. Tap on the INSPEC module in the Lucid Scribe app and power on the device.
 
 ### Wi-Fi
 
-Once connected via BLE, configure and enable Wi-Fi under [Network Settings](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#network-settings) to open the video stream.
+Once connected via Bluetooth, configure the Wi-Fi connection under [Network Settings](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#network-settings) to open the video stream:
+
+1. Enter the Network Name
+
+2. Enter the Security Key
+
+3. Enable Wi-Fi
 
 ## Camera Placement
 
@@ -40,19 +46,71 @@ As the INSPEC watches you sleep, so you can learn to watch yourself while you sl
 
 ### Sense of Awareness
 
-We have the input from the 5 senses. These evoke memories from the past and concerns about the future, which in turn invoke feelings and emotions that feed back into the input from the senses, evoking further memories and thoughts and eventually seeding dreams.
+Our five senses constantly feed us information. This evokes memories from the past and concerns about the future, which in turn invokes feelings and emotions that feed back into the input from the senses, evoking further memories and thoughts and eventually seeding dreams.
 
 The practice is to develop and train a new sense, so to speak; a sense of awareness. This is done by becoming aware of all input from the senses; and especially aware of how it is processed - as in, which thoughts and feelings the input evokes.
 
-With the INSPEC positioned to look back at you and monitor your face, do the same and keep redirecting your awareness back to the input from the 5 senses. Listen intently for the most subtle sounds you can hear. Feel the effect of gravity on your body and the comfort of lying in bed. Become aware of where your body is located. Watch your breathing without controlling it. Feel your heartbeat. 
+- Position the INSPEC: Set the device to monitor your face as you sleep, do the same and begin observing yourself.
 
-Each time you notice your thoughts drifting off, make an effort to bring your awareness back to the input from the 5 senses and cycle through them.
+- Redirect Awareness: Focus on your senses one at a time:
 
-### Inward Focus
+  - Hearing: Listen for subtle sounds around you.
 
-When you notice your thoughts drifting off too much, focus intently on what you can see in the dark with your eyes closed. Look for any patterns and regions with residual light. Your eyelids should feel heavy and remain closed and relaxed on their own by now. Roll your closed eyes upwards slightly so that they would be looking at your eyebrows if they were open, then focus them a little towards the middle so that they are aimed between the eyebrows. Move them slightly higher until it feels like you are straining a muscle, but not so much that it hurts. They may begin to twitch and increase the illuminated regions. Fully relax them every few seconds, then strain them upwards and inwards again. This will trigger the INSPEC to flash the LED, seeding new regions with residual light and inducing hypnagogic hallucinations and eventually dreams.
+  - Touch: Notice the weight of your body, the pull of gravity, and the comfort of your bed.
 
-Whenever an audio track plays, increase your situational awareness and focus on what you can see, hear, and feel.
+  - Body Awareness: Sense your physical presence and where you are located.
+
+  - Breathing: Observe your breath naturally, without trying to control it.
+
+  - Heartbeat: Feel the rhythm of your heart.
+
+Each time you notice your thoughts drifting off, make an effort to bring your awareness back to the input from the five senses and cycle through them.
+
+### Wakeful Induction 
+
+#### Inward Focus
+
+When you notice your thoughts drifting off too much, focus intently on what you can see in the dark with your eyes closed. Your eyelids should feel heavy and remain closed and relaxed on their own by now.
+
+- Visual Focus: Notice what you can see in the darkness with your eyes closed. Look for faint patterns, light, or shapes.
+
+#### Eye Positioning
+
+  - Gently roll your closed eyes upward, as if looking toward your eyebrows.
+
+  - Cross them slightly inward, aiming toward the space between your eyebrows.
+
+  - Adjust the position upward until you feel a slight strain, but no pain.
+
+  - Fully relax your eyes every few seconds, then repeat.
+
+Your eyes may begin to twitch when straining upwards and increase the illuminated regions.
+
+This will manually trigger the INSPEC to flash the LED, seeding new regions with residual light and inducing hypnagogic hallucinations and eventually dreams.
+
+### Dream Exit Induction
+
+If the audio track or LEDs wake you up from a dream:
+
+- Remain still and move as little as possible.
+
+- Think back to the dream you were having and imagine how would have taken conscious control.
+
+- Visualize yourself flying through the dreamscape:
+
+  - Imagine the feeling of the wind in your face.
+
+  - Sense the feeling of vertigo as you change direction.
+
+- Expand your situational awareness by questioning where you are located.
+
+- Repeat the practices:
+
+  - Sense of Awareness
+
+  - Inward Focus
+
+  - Eye Positioning
 
 > *(It is focus of attention, of consciousness, which is without diversion or deviation. No other energy available to you as human is as powerful. As a lens will direct energy you call light, so you can use consciousness.)*
 
