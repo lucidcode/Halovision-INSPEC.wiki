@@ -144,8 +144,8 @@ If the audio track or LEDs wake you up from a dream:
 
 - Repeat the practices:
 
-  - [Sense of Awareness](https://github.com/lucidcode/Halovision-INSPEC/wiki/Setup%E2%80%90en#sense-of-awareness=
+  - [Sense of Awareness](https://github.com/lucidcode/Halovision-INSPEC/wiki/Setup%E2%80%90en#sense-of-awareness)
 
   - [Inward Focus](https://github.com/lucidcode/Halovision-INSPEC/wiki/Setup%E2%80%90en#sense-of-awareness)
 
-  - [Eye Positioning](https://github.com/lucidcode/Halovision-INSPEC/wiki/Setup%E2%80%90en#eye-positioning=
+  - [Eye Positioning](https://github.com/lucidcode/Halovision-INSPEC/wiki/Setup%E2%80%90en#eye-positioning)
