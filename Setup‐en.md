@@ -66,6 +66,14 @@ The practice is to develop and train a new sense, so to speak; a sense of awaren
 
 Each time you notice your thoughts drifting off, make an effort to bring your awareness back to the input from the five senses and cycle through them.
 
+***
+
+> *(It is focus of attention, of consciousness, which is without diversion or deviation. No other energy available to you as human is as powerful. As a lens will direct energy you call light, so you can use consciousness.)*
+
+\- Robert Monroe: Far Journeys
+
+***
+
 ### Wakeful Induction 
 
 #### Inward Focus
@@ -111,7 +119,3 @@ If the audio track or LEDs wake you up from a dream:
   - Inward Focus
 
   - Eye Positioning
-
-> *(It is focus of attention, of consciousness, which is without diversion or deviation. No other energy available to you as human is as powerful. As a lens will direct energy you call light, so you can use consciousness.)*
-
-\- Robert Monroe: Far Journeys
