@@ -44,6 +44,10 @@ The effect is reduced if you wake up every morning at 05:00 instead of 07:00. Tr
 
 As the INSPEC watches you sleep, so you can learn to watch yourself while you sleep.
 
+### Dream Induction
+
+Use the Deep Playlist or Reality Checks modules in the Lucid Scribe app to to play the audio track throughout the day. Perform a state test each time you hear the track. It is more effective to question your state than to perform reality checks; ask yourself if you are dreaming, exam where you are and how you got there, and be on the lookout for anything that seems surreal. When the INSPEC detects rapid-eye-movement patterns and plays the audio track, you should be primed to question your state in the dream and take conscious control. If the audio track wakes you up, continue with the [Dream Exit Induction](https://github.com/lucidcode/Halovision-INSPEC/wiki/Setup%E2%80%90en#dream-exit-induction) practice. You can lower the volume and play soft background music during the night to lower the chances of it waking you up.
+
 ### Sense of Awareness
 
 Our five senses constantly feed us information. This evokes memories from the past and concerns about the future, which in turn invokes feelings and emotions that feed back into the input from the senses, evoking further memories and thoughts and eventually seeding dreams.
@@ -78,9 +82,7 @@ Each time you notice your thoughts drifting off, make an effort to bring your aw
 
 #### Inward Focus
 
-When you notice your thoughts drifting off too much, focus intently on what you can see in the dark with your eyes closed. Your eyelids should feel heavy and remain closed and relaxed on their own by now.
-
-- Visual Focus: Notice what you can see in the darkness with your eyes closed. Look for faint patterns, light, or shapes.
+When you notice your thoughts drifting off too much, focus intently on what you can see in the dark with your eyes closed. Look for faint patterns, light, or shapes. Your eyelids should feel heavy and remain closed and relaxed on their own by now.
 
 #### Eye Positioning
 
@@ -114,8 +116,8 @@ If the audio track or LEDs wake you up from a dream:
 
 - Repeat the practices:
 
-  - Sense of Awareness
+  - [Sense of Awareness](https://github.com/lucidcode/Halovision-INSPEC/wiki/Setup%E2%80%90en#sense-of-awareness=
 
-  - Inward Focus
+  - [Inward Focus](https://github.com/lucidcode/Halovision-INSPEC/wiki/Setup%E2%80%90en#sense-of-awareness)
 
-  - Eye Positioning
+  - [Eye Positioning](https://github.com/lucidcode/Halovision-INSPEC/wiki/Setup%E2%80%90en#eye-positioning=
