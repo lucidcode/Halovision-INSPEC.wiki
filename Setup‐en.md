@@ -14,15 +14,23 @@ Once connected via Bluetooth, configure the Wi-Fi connection under [Network Sett
 
 3. Enable Wi-Fi
 
-## Camera Placement
+## Camera
 
-### Above
+### Placement
+
+The camera should be orientated so that your face appears right-side up, close enough so that your face takes up the majority of the frame. It can be secured above your head on the headboard or beside you on a bedside table.
+
+#### Above
 
 Secure the camera above the bed, facing down. Ensure that [vertical flip](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#vertical-flip) is enabled so that the video feed appears right side up.
 
-### Beside
+#### Beside
 
 Place the camera on a bedside table or edge of the bed facing the pillow. Enable [horizontal mirror](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#horizontal-mirror) and ensure that the tilt matches the angle of your face to improve the efficiency of the face detection algorithm.
+
+#### Focus
+
+Manually turn the lens clockwise or counter-clockwise to adjust the focus until the image becomes sharp. The lens ring can also be manually turned for further adjustments and to lock the focus in place.
 
 ## IR Spotlight Placement
 
