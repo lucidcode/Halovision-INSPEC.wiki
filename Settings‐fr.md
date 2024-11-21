@@ -176,6 +176,14 @@ Le nom du réseau Wi-Fi auquel se connecter.
 
 Le mot de passe pour le réseau Wi-Fi.
 
+### Adresse IP (IP Address)
+
+L'adresse IP de l'appareil INSPEC.
+
+### Démarrer Deuxième Flux (Start Second Stream)
+
+Démarre un deuxième flux vidéo sur le port `8082` pour permettre une connexion parallèle de Lucid Scribe Desktop.
+
 ## Paramètres Caméra (Camera Settings)
 
 ![INSPEC Paramètres Caméra](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/camera.png?raw=true "INSPEC Paramètres Caméra")
