@@ -176,6 +176,16 @@ De naam van het WLAN-netwerk waarmee een verbinding moet worden gemaakt.
 
 Het wachtwoord voor het Wi-Fi-netwerk.
 
+### IP Adresse (IP Address)
+
+Het IP-adres van het INSPEC apparaat.
+
+### Tweede Stream Starten (Start Second Stream)
+
+Start een tweede videostream op poort `8082` om een parallelle verbinding vanaf Lucid Scribe Desktop mogelijk te maken.
+
+Startet einen zweiten Video-Stream auf Port `8082`, um eine parallele Verbindung von Lucid Scribe Desktop zu ermöglichen.
+
 ## Camera Instellingen (Camera Settings)
 
 ![INSPEC Camera Instellingen](https://github.com/lucidcode/Halovision-INSPEC/raw/master/images/settings/camera.png?raw=true "INSPEC Camera Instellingen")
