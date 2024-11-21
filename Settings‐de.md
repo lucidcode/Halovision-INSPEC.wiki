@@ -178,11 +178,11 @@ Das Passwort für die Verbindung mit dem WLAN-Zugangspunkt.
 
 ### IP Adresse (IP Address)
 
-Het IP-adres van het INSPEC apparaat.
+Die IP-Adresse des INSPEC-Geräts.
 
-### Tweede Stream Starten (Start Second Stream)
+### Zweiten Stream Starten (Start Second Stream)
 
-Start een tweede videostream op poort `8082` om een parallelle verbinding vanaf Lucid Scribe Desktop mogelijk te maken.
+Startet einen zweiten Video-Stream auf Port `8082`, um eine parallele Verbindung von Lucid Scribe Desktop zu ermöglichen.
 
 ## Kamera Einstellungen (Camera Settings)
 
