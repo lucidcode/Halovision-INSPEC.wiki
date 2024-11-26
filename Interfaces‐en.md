@@ -1,3 +1,35 @@
+# Webhook API
+
+The INSPEC provides webhooks for real-time interaction.
+
+### Start the webhook API server
+
+```bash
+cd api
+python webhook_server.py
+```
+
+### Start the webhook demo
+
+```bash
+cd api
+python webhook_demo.py
+```
+
+## Endpoints
+
+### Trigger
+
+The `trigger` webhook is called when REM sleep is detected, allowing external systems to respond by triggering audio, visual, or other types of alerts.
+
+### REM
+
+The `rem` webhook is triggered whenever an eye movement is detected, providing the total eye movement count since REM detection began.
+
+### Variance
+
+The `variance` webhook provides raw data on the variance (amount of change) between the last two video frames.
+
 # Bluetooth
 
 The INSPEC advertises a BLE service with the appearance of an Human Interface Device.
