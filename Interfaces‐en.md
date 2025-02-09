@@ -90,6 +90,12 @@ The device's IP address. Sent automatically when a BLE connection is established
 
 Example: `ip:192.168.1.2`
 
+### Version
+
+The device's firmware version.
+
+Example: `version:1.0.0`
+
 ### Directories
 
 Sent by request and lists the session directories.
@@ -108,9 +114,15 @@ The camera image. Sent when requested over multiple packages.
 
 ### IP
 
-Requests the devices IP address.
+Requests the device's IP address.
 
 Example: `request.ip`
+
+### Version
+
+Requests the device's firmware version.
+
+Example: `request.version`
 
 ### Image
 
