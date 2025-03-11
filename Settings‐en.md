@@ -72,7 +72,7 @@ Monitors the video feed and triggers [Audio](https://github.com/lucidcode/Halovi
 
 ### NREM1 Detection
 
-The NREM1 Detection algorithm identifies sleep onset, the first stage of non-rapid eye movement (NREM) sleep, when no motion above the [Trigger Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#trigger-threshold) is detected for the amount of time configured in the [NREM1 Delay](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#nrem1-delay). This can be used for Targeted Dream Incubation (TDI) and to assist with FILD after WBTB.
+Identifies sleep onset, the first stage of non-rapid eye movement (NREM) sleep, when no motion above the [Trigger Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#trigger-threshold) is detected for the amount of time configured in the [NREM1 Delay](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#nrem1-delay). This can be used for Targeted Dream Incubation (TDI) and to assist with FILD after WBTB.
 
 ### Motion Detection
 
