@@ -120,7 +120,7 @@ Range: `1` - `30` minutes.
 
 ### NREM1 Delay
 
-The amount of time to wait before triggering the [NREM Detection](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#nrem1-detection) algorithm.
+The amount of time to wait before triggering the [NREM1 Detection](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#nrem1-detection) algorithm.
 
 Range: `1` - `10` minutes.
 
