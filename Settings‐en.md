@@ -70,6 +70,10 @@ Range: `1` - `32`.
 
 Monitors the video feed and triggers [Audio](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#audio) and [LEDs](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#leds) if 8 eye movements above the [Trigger Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#trigger-threshold) are counted within a minute. Resets if any movement above the [Toss Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#toss-threshold) is detected.
 
+### NREM1 Detection
+
+The NREM1 Detection algorithm identifies sleep onset, the first stage of non-rapid eye movement (NREM) sleep, when no motion above the [Trigger Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#trigger-threshold) is detected for the amount of time configured in the [NREM1 Delay](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#nrem1-delay). This can be used for Targeted Dream Incubation (TDI) and to assist with FILD after WBTB.
+
 ### Motion Detection
 
 Monitors the video feed and triggers when any motion above the [Trigger Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#trigger-threshold) is detected.
@@ -98,21 +102,27 @@ Range: `1` - `64`.
 
 ### Pixel Range
 
-The amount of neighboring pixels in a row that must be above the [Pixel Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#pixel-threshold) for a pixel to be counted in the [Trigger Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#trigger-threshold). This filters out background noise from individual pixels changing.
+The amount of neighboring pixels in a row that must be above the [Pixel Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#pixel-threshold) for a pixel to be counted in the [Trigger Threshold](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#trigger-threshold). This filters out background noise from individual pixel fluctations.
 
-Range: `1` - `64`.
+Range: `1` - `64` pixels.
 
-### Trigger Delay (seconds)
+### Trigger Delay
 
 The delay before triggering visual and audio alerts when REM is detected.
 
-Range: `0` - `300`.
+Range: `0` - `300` seconds.
 
-### Trigger Interval (minutes)
+### Trigger Interval
 
 The amount of time to wait between triggers during extended REM periods.
 
-Range: `1` - `30`.
+Range: `1` - `30` minutes.
+
+### NREM1 Delay
+
+The amount of time to wait before triggering the [NREM Detection](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#nrem1-detection) algorithm.
+
+Range: `1` - `10` minutes.
 
 ## Face Detection
 
