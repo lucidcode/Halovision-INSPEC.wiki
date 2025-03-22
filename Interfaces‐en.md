@@ -30,6 +30,10 @@ The `rem` webhook is triggered whenever an eye movement is detected, providing t
 
 The `variance` webhook provides raw data on the variance (amount of change) between the last two video frames.
 
+### Quality
+
+The `quality` webhook provides raw data on the sleep quality indicator.
+
 # Bluetooth
 
 The INSPEC advertises a BLE service with the appearance of an Human Interface Device.
