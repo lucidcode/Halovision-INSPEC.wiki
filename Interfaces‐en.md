@@ -154,7 +154,7 @@ Example: `update.setting.LEDs:RGB`
 
 ### Flash LEDs
 
-Triggers the LED sequence.
+Triggers the LED sequence to flash at the configured interval with the selected color.
 
 Example: `flash.leds`
 
