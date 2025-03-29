@@ -152,11 +152,23 @@ Updates a [setting](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings
 
 Example: `update.setting.LEDs:RGB`
 
+### Flash LEDs
+
+Triggers the LED sequence.
+
+Example: `flash.leds`
+
 ### Disconnect
 
 Disconnects the BLE connection.
 
 Example: `disconnect`
+
+### Restart
+
+Reboots the INSPEC device.
+
+Example: `restart`
 
 # HTTP
 
