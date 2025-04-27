@@ -140,6 +140,10 @@ Limits the algorithm to measure variances inside the region near the eyes. This 
 
 Draws a rectangle around the face region.
 
+### Artifact Filter
+
+Filters artifacts, like body movements from breathing, by ignoring movements in the face region if there are also movements outside the face region.
+
 ### Face Stages
 
 Lower stages results in a faster detection rate, but less accurate.
