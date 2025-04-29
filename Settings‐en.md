@@ -92,6 +92,10 @@ Range: `1` - `1000`.
 
 The amount of pixels that must change between video frames for the [REM Detection](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#rem-detection) algorithm to consider it a toss and turn movement and reset the eye movement count to 0.
 
+### Toss Cooldown
+
+The delay in seconds to wait before detecting eye movements again after a toss and turn movement was detected.
+
 Range: `100` - `10000`.
 
 ### Pixel Threshold
