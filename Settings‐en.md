@@ -130,7 +130,11 @@ Range: `1` - `10` minutes.
 
 ### Track Face
 
-When enabled, the algorithm will only measure variances inside the region of a face if a face is detected in the video feed. This overrides some camera settings to optimize the images for face detection.
+Limits the variance detection to face regions detected with the Haar cascade classifier.
+
+### TensorFlow
+
+Limits the variance detection to face regions detected with TensorFlow.
 
 ### Track Eyes
 
@@ -142,7 +146,11 @@ Draws a rectangle around the face region.
 
 ### Artifact Filter
 
-Filters artifacts, like body movements from breathing, by ignoring movements in the face region if there are also movements outside the face region.
+Filters artifacts, like body movements from breathing, by ignoring movements in the face region if there are movements outside the face region.
+
+### Face Confidence
+
+Lower confidence results in more detections, but less accurate.
 
 ### Face Stages
 
