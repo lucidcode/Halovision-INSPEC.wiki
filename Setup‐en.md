@@ -52,7 +52,7 @@ The practices should be carried out after several hours of sleep. If you normall
 
 The effect is reduced if you wake up every morning at 05:00 instead of 07:00. Try to maintain the 23:00 to 07:00 routine from Monday to Friday and then practice at 05:00 on Saturdays and Sundays.
 
-## First Night Instructions – Getting Started with INSPEC
+## First Night Instructions – Getting Started with the INSPEC
 
 - Prepare for Sleep:
 
