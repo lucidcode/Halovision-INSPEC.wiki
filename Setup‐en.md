@@ -70,7 +70,7 @@ The effect is reduced if you wake up every morning at 05:00 instead of 07:00. Tr
 
   - Press the NanoPause button (second from the right) to delay the cues for 25 minutes.
 
-  - Roll into position and face the INSPEC device so that it detects your face.
+  - Roll into position and face the INSPEC so that it detects your face.
 
   - Drift back to sleep while calmly focusing on any sights, sounds, and bodily sensations.
 
