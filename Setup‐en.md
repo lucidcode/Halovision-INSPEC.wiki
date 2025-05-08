@@ -60,13 +60,11 @@ The effect is reduced if you wake up every morning at 05:00 instead of 07:00. Tr
 
   - Set the volume to 0%.
 
-  - Go to sleep as usual and sleep until around 05:00.
+  - Go to sleep as usual.
 
-- Middle-of-the-Night Setup (around 05:00):
+- Wake up at 05:00:
 
-  - Gently wake up.
-
-  - Turn the volume up to ~20%.
+  - Turn the volume up to 20%.
 
   - Press the NanoPause button (second from the right) to delay the cues for 25 minutes.
 
@@ -74,9 +72,7 @@ The effect is reduced if you wake up every morning at 05:00 instead of 07:00. Tr
 
   - Drift back to sleep while calmly focusing on any sights, sounds, and bodily sensations.
 
-- Dream Cueing:
-
-  - The INSPEC will detect when you are dreaming and will play the audio cues to help you become lucid.
+  - The INSPEC will detect when you are dreaming and play the audio cues to help you become lucid.
 
 - If a Cue Wakes You:
 
