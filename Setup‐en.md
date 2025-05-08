@@ -6,7 +6,7 @@ Ensure that Bluetooth is enabled on your phone. Tap on the INSPEC module in the 
 
 ### Wi-Fi
 
-Once connected via Bluetooth, configure the Wi-Fi connection under [Network Settings](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#network-settings) to open the video stream:
+Once connected via Bluetooth, tap on the INSPEC icon to open the settings and configure the Wi-Fi connection under [Network Settings](https://github.com/lucidcode/Halovision-INSPEC/wiki/Settings%E2%80%90en#network-settings) to open the video stream:
 
 1. Enter the Network Name
 
@@ -46,11 +46,45 @@ Aim the infrared spotlight at the roof or towards the wall you are facing. The r
 
 ### REM phases
 
-The practices should be carried out after several hours of sleep. If you normally sleep between 23:00 - 07:00, then you should sleep for 5-6 hours before positioning yourself; i.e. around 4-5 o'clock in the morning.
+The practices should be carried out after several hours of sleep. If you normally sleep from 23:00 to 07:00, then you should sleep for 5-6 hours before positioning yourself; i.e. around 4-5 o'clock in the morning.
 
 ### Routine
 
-The effect is reduced if you wake up every morning at 05:00 instead of 07:00. Try to maintain the 23:00 - 07:00 routine from Monday to Friday and then practice at 05:00 on Saturdays and Sundays.
+The effect is reduced if you wake up every morning at 05:00 instead of 07:00. Try to maintain the 23:00 to 07:00 routine from Monday to Friday and then practice at 05:00 on Saturdays and Sundays.
+
+## First Night Instructions – Getting Started with INSPEC
+
+- Prepare for Sleep:
+
+  - Disable the LEDs under settings.
+
+  - Set the volume to 0%.
+
+  - Go to sleep as usual and sleep until around 05:00.
+
+- Middle-of-the-Night Setup (around 05:00):
+
+  - Gently wake up.
+
+  - Turn the volume up to ~20%.
+
+  - Press the NanoPause button (second from the right) to delay the cues for 25 minutes.
+
+  - Roll into position and face the INSPEC device so that it detects your face.
+
+  - Drift back to sleep while calmly focusing on any sights, sounds, and bodily sensations.
+
+- Dream Cueing:
+
+  - The INSPEC will detect when you are dreaming and will play the audio cues to help you become lucid.
+
+- If a Cue Wakes You:
+
+  - Stay completely still and keep your eyes closed.
+
+  - Recall the dream in as much detail as possible, focusing on things you saw, heard, and felt.
+
+  - Imagine how you would change the dream.
 
 ## Practice
 
