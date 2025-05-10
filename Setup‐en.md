@@ -18,7 +18,7 @@ Once connected via Bluetooth, tap on the INSPEC icon to open the settings and co
 
 ### Placement
 
-The camera should be orientated so that your face appears right-side up, close enough so that your face takes up the majority of the frame. It can be secured above your head on the headboard or beside you on a bedside table.
+The camera should be orientated so that your face appears right-side up, close enough so that your face takes up the majority of the frame. It can be secured above your head on the headboard or placed beside you on a bedside table.
 
 #### Above
 
