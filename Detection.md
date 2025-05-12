@@ -1,4 +1,4 @@
-There are many variables that affect detection. Here are some tips to setup the INSPEC to avoid false positives without missing true positives.
+There are many variables that affect detection. Here are some tips to set up the INSPEC to avoid false positives without missing true positives.
 
 ## Illumination
 
