@@ -184,7 +184,7 @@ The IP address of the INSPEC device.
 
 ### Image Quality
 
-Controls the image compression quality. Better quality increases the image size and may cause lag on slow Wi-Fi networks and older phones.
+Controls the image compression quality. Better quality increases the image size but may cause lag on slow Wi-Fi networks and older phones.
 
 Range: `20` - `100`.
 
