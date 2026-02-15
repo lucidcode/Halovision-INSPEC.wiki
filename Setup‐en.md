@@ -2,7 +2,7 @@
 
 ### Bluetooth
 
-Ensure that Bluetooth is enabled on your phone. Tap on the INSPEC module in the [Lucid Scribe app](https://play.google.com/store/apps/details?id=com.lucidcode.lucidscribe) and power on the device.
+Ensure that Bluetooth is enabled on your phone. Tap on the INSPEC module in the Lucid Scribe app on [Android](https://play.google.com/store/apps/details?id=com.lucidcode.lucidscribe) or [iOS](https://apps.apple.com/us/app/lucid-scribe-lucid-dreaming/id6755086169) and power on the device.
 
 ### Wi-Fi
 
